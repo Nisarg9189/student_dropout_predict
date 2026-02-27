@@ -148,7 +148,7 @@ def main():
         # 🔥 Risk Level Logic
             if percent >= 80:
                 risk_level = 2   # High
-            elif percent >= 30:
+            elif percent >= 30 and percent < 80:
                 risk_level = 1   # Medium
             else:
                 risk_level = 0   # Low

@@ -1,2 +1,4 @@
 /eduguard.zip
 /xgboost_dropout_model.pkl
+/eduguard/eduguard-mongodb/backend/node_modules/
+/eduguard/eduguard-mongodb/frontend/node_modules/
